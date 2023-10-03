@@ -69,7 +69,8 @@ level-name=RAD BBOP
 
 If you encounter an error
 
-![image](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/ea7762e6-a827-471d-9260-ec56cc51a2d4)
+![JavaVersion 5](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/461716aa-55f4-4c02-a2d0-d257bf39d34b)
+
 
 that means you installed java 32-bit uninstall it and make sure you install 64-bit
 
