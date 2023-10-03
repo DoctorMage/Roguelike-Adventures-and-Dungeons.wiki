@@ -75,7 +75,7 @@ that means you installed java 32-bit uninstall it and make sure you install 64-b
 
 If you encounter the error
 
-![image](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/8a275d74-9387-487f-b2d8-6aaac417f580)
+![JavaVersion 6](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/3cfec1c2-bbf0-498b-a31e-5f1f62d55c82)
 
 It means you have Java 9 - 20 installed.
 You need to specify Java 8 path in .bat file.
@@ -92,7 +92,6 @@ You need to specify Java 8 path in .bat file.
 7. For me the whole file would look like this:
  "C:\Program Files\Java\jre1.8.0_291\bin\java.exe" -Xms2048m -Xmx4096m -XX:PermSize=256m -jar forge-1.12.2-14.23.5.2860.jar nogui
  
-![204135263-351165d4-1ffb-4f23-a3f7-1987f271484a](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/59c94a5c-a4e2-4cd8-a421-a9a404ca796a)
 
 * Side Note
 
