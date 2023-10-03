@@ -15,10 +15,10 @@ In the window that appears you need to set your desired Pregenerator radius. And
 * Try with low numbers(10-15-20) first to see how your PC will handle it.
 
 * Note thought, radius is defined  in chunks. So for example if you want to generate you world with 1000x1000 block size(from -500 to 500) you need to divide 1000/16 to get how much chunks you need to set.
-![Pregen 1](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/1dedd680-816a-48d9-b379-c5313ea9748a)
+![Pregen 1](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/f739c8a1-0a68-4606-acc7-ffb4ab7f84aa)
 
 * Reopen pre-gen screen and scroll down to see your current progress.
-![Pregen 2](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/af607519-3717-4200-b20b-09c4500ea3ce)
+![Pregen 2](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/a0064dae-6198-4cd6-a2d4-f2923cb9462a)
 * To stop current pre-gen set Pregenerator radius to 1 lower than the current progress it reached and restart your world.
 
 (example if pregen reached 401 and you wished to stop it you would have you set radius to 400)
