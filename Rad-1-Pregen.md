@@ -8,6 +8,8 @@ It's highly recommended to create a ⁠backup of your world before doing it.
 
 **Pregen is suggested for servers with high consistant player counts (4+)**
 
+**While Pregen is occuring no one should be on the server to prevent any issues as this is an intensive process**
+
 # Pregen
 
 In the window that appears you need to set your desired Pregenerator radius. And click Back to game button.
