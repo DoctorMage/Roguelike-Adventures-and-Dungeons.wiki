@@ -54,7 +54,7 @@ https://www.java.com/en/download/manual.jsp
 
 # Notes
 
-To turn off the server type stop in the console window and hit enter
+To turn off the server type **STOP** in the console window and hit enter
 
 The Server is joinable after [Thread-47/INFO] [THAUMCRAFT]: Stopping aura thread for dim (random number) appears in the console
 
@@ -78,7 +78,7 @@ If you encounter the error
 
 ![JavaVersion 6](https://github.com/DoctorMage/Roguelike-Adventures-and-Dungeons/assets/85318453/3cfec1c2-bbf0-498b-a31e-5f1f62d55c82)
 
-It means you have Java 9 - 20 installed.
+It means you have Java 9 or any higher version installed.
 You need to specify Java 8 path in .bat file.
 
 1. Download Java 8 here https://www.java.com/en/download/manual.jsp (Offline or Online install 64 bit)
@@ -96,5 +96,5 @@ You need to specify Java 8 path in .bat file.
 
 * Side Note
 
-Minecraft 1.17 - 1.20 and higher require java 17
+Minecraft 1.17 and higher require java 17
 if your not using those java versions for anything the easiest solution is uninstalling them
