@@ -30,3 +30,7 @@ It's also highly recommended to completely restart Minecraft after pregen is fin
 # Notes
 
 If your doing a large pregen number its reccomended to keep and eye on ram usage and restart the server every so often
+
+Keep an eye othe process whil its occuring
+
+Avoid doing to high amounts as it can cause issues
